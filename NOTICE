@@ -1,0 +1,17 @@
+This repository adapts the weak-coupling canonical Bose-Hubbard formalization
+from cubic-bose-hubbard-bec-lean (Kou Misaki, Apache-2.0,
+https://github.com/takkyu2/cubic-bose-hubbard-bec-lean,
+Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25576090):
+
+- The BH/ directory reproduces BH/ and Solution.lean (as BH/Weak.lean) from
+  cubic-bose-hubbard-bec-lean under the Apache License, Version 2.0.
+- Mott/Model.lean, Mott/Equilibrium.lean, and Mott/Ladder.lean adapt
+  BH/Model.lean, BH/Equilibrium.lean, and parts of BH/Sectors.lean from
+  cubic-bose-hubbard-bec-lean to periodic cubic side lengths L + 2 >= 2
+  (retaining both directed nearest-neighbor bond labels at side length 2).
+- The unshifted propagator and positivity lemmas in Mott/Heat.lean adapt
+  BH/TwoTime.lean from cubic-bose-hubbard-bec-lean.
+- Mott/DominantMode.lean adapts BH/Observables.lean from
+  cubic-bose-hubbard-bec-lean.
+- scripts/Interface.lean adapts the local Lake declaration audit to the Mott
+  namespace and the additional model definitions.

@@ -1,0 +1,10 @@
+# Expected SHA-256 digests for the four finite-window proposal and certificate manifests.
+# Format: <sha256>  <tag>/<manifest>
+052244ff29b7214f8cdbed8e12e910335aab08355bc9cd3c39f0a94fd607116e  FarLow/manifest.sha256
+24ba9141eabbd0f8285df2f6ebf0219a1e7d1ec12059ea09f6611622d16278e7  FarLow/certificate.sha256
+67714f1b289b90b85dc7dd89a3776f71e8750fb8a15d98bb43f76d3db51a0ccd  FarHigh/manifest.sha256
+1d4f0b6db71a9457cda8618a9af8110698a2706dfdf230576f5bc57f9860cfb8  FarHigh/certificate.sha256
+b90b61d8901d2158abe7d70dc45933e9a020c072c30ce44694d2897ef4d8dde5  Low/manifest.sha256
+6e6ee4da470daca86c8a67613fd76a523f20c854d664dc7f4180ca22cd797d0b  Low/certificate.sha256
+12fdc3c233c5a75eafc293bd1dbaea35befdffb90025cda6b848bf62514d294f  High/manifest.sha256
+cc2946f06a09b86e62ea942dd60ddd7dafc3e15d73bf3ad4fff8cc08dc78751f  High/certificate.sha256

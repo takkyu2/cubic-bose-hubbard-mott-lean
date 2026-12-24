@@ -1,0 +1,352 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Proof of the Superfluid-to-Mott Transition in the Three-Dimensional Soft-Core Bose–Hubbard Model",
+    "description": "We study the standard single-component, single-orbital soft-core Bose–Hubbard model H_phys = -t Σ_{x ∈ Λ_S} Σ_{j=1}^3 (b_{x+e_j}† b_x + b_x† b_{x+e_j}) + (U/2) Σ_x n_x(n_x - 1) (t > 0) at zero temperature on every periodic three-dimensional simple cubic lattice Λ_S = (ℤ/Sℤ)³ of arbitrary integer side length S ≥ 2 (volume V = S³, parameterized in Lean by S = L + 2, and S = L + 3 when comparing against the weak-coupling regime), retaining both opposing directed bond labels at S = 2 and with no local occupation cutoff. At exact commensurate unit filling N = V and dimensionless coupling g = U/t, we prove fifteen theorems in the Mott namespace. First, for every g > 0 and every finite box S ≥ 2, a two-copy color-rotation inequality proves strict monotonicity of the single-particle addition costs A_k = E_{k+1} - E_k, strict positivity of the charge gap Δ_ch/t = E_{V+1} + E_{V-1} - 2 E_V > 0, strict dominance of the neutral excitation gap Δ_neu/t > Δ_ch/t, exact attainment of the first excited level, and a full Fock-space grand-canonical gap theorem over all unbounded site occupations and all normalized complex superpositions of finite grand energy (showing that the unit-filling ground state minimizes the grand energy if and only if μ ∈ [A_{V-1}, A_V], and whenever μ ∈ [A_{V-1}, A_V] achieving the optimal spectral margin d(μ) = min(μ - A_{V-1}, A_V - μ)). Second, in the strong-coupling regime g ≥ 1547/50 = 30.94, combining a canonical background variational bound, open-line path switching and erasure, and four kernel-checked finite-window endpoint certificates (widths 9 and 13) yields a single volume-independent closed chemical-potential interval [a, b] ⊂ (0, g) of width b - a > 123181/10⁶ strictly inside the charge and neutral gaps at every S ≥ 2, minimizing the grand energy against every nonnegative total particle number k ∈ ℕ; one-body correlations γ(x, y) = ⟨b_x† b_y⟩ decay exponentially in periodic graph distance with constants (C, r) uniform across all g ≥ 1547/50 and all S ≥ 2; the condensate fraction q, physical superfluid stiffness Υ = t D, and two-sided optical Drude weight D vanish in the thermodynamic limit even along arbitrary box-dependent sequences g_L ≥ 1547/50 and axes j_L; and every vague subsequential limit ν of the optical spectral measures has zero mass on (-123181/10⁶, 123181/10⁶). Third, an enumeration-free specialization of the same open-line comparison proves the explicit gap lower bound √(g² - 36g + 36), exponential decay, and insulating optical response for all g > 6(3 + 2√2) ≈ 34.9706 without generated window certificates. Fourth, on the common periodic cubic boxes S = L + 3 ≥ 3 at unit filling and T = 0, specializing the weak-coupling bounds from cubic-bose-hubbard-bec-lean establishes uniform condensation (q ≥ 4/5, γ(x, y) ≥ 3/5), persistent stiffness and Drude weight (8/5 ≤ Υ/t = D ≤ 2), and a surviving zero-frequency optical atom ν({0}) ≥ 8/5 for 0 < g ≤ 2⁻²⁶, proving that the lower limit liminf_{L→∞} q fails to be real-analytic at some point in [2⁻²⁶, 1547/50] (and in [2⁻²⁶, 6(3 + 2√2)] without enumeration). The eleven enumeration-free theorems and all 278 ordinary modules verify via scripts/verify.sh and scripts/compare.sh (and passed a clean Linux x86-64 11-target lake comparator check with Lean 4.36.0 and con-ron); the complete fifteen-theorem proof including all 1,872 externally generated finite-window modules has been independently rebuilt from clean sources and verified with both Lean 4.36.0 and con-ron on Linux x86-64 using only Lean's three standard axioms.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Proof of the Superfluid-to-Mott Transition in the Three-Dimensional Soft-Core Bose–Hubbard Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained proof of the zero-temperature unit-filling Mott gap, exponential one-body clustering, vanishing superfluid stiffness and optical Drude weight, open optical spectral gap, and superfluid-to-Mott nonanalyticity in the three-dimensional canonical Bose–Hubbard model without any local occupation cutoff. For all g > 0, a two-copy color-rotation comparison establishes strict addition-cost convexity, strict dominance of the neutral gap over the charge gap, and a connected four-point inequality bounding the two-cut current correlation and finite-volume Drude weight. For strong coupling, regulated resolvent expansions separate an open particle or hole line from a constrained canonical background; local variational site release bounds the constrained background energy, wiring switches and erasure control arbitrary unbounded occupancies, and a finite-window dynamic-programming inequality (verified in the Lean kernel from untrusted numerical proposals across four window endpoints of widths 9 and 13) closes the threshold at g ≥ 1547/50 with certified gap width exceeding 123181/10⁶, while an enumeration-free variant closes g > 6(3 + 2√2) directly with gap bound √(g² - 36g + 36). Comparing on common boxes S = L + 3 ≥ 3 with the weak-coupling regime adapted from cubic-bose-hubbard-bec-lean establishes nonanalyticity of liminf q on [2⁻²⁶, 1547/50]. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Boson localization and the superfluid-insulator transition",
+      "authors": [
+        "Matthew P. A. Fisher",
+        "Peter B. Weichman",
+        "G. Grinstein",
+        "Daniel S. Fisher"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.40.546",
+      "location": "Physical Review B 40, 546–570 (1989)",
+      "note": "Foundational phase-diagram study of the Bose–Hubbard model and the zero-temperature superfluid-to-Mott-insulator transition. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Strong-coupling expansions for the pure and disordered Bose-Hubbard model",
+      "authors": [
+        "J. K. Freericks",
+        "H. Monien"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.53.2691",
+      "location": "Physical Review B 53, 2691–2700 (1996)",
+      "note": "Background reference for the standard single-orbital soft-core Bose–Hubbard Hamiltonian and strong-coupling Mott-lobe estimates. No expansion or theorem from this paper is assumed."
+    },
+    {
+      "title": "Quantum phase transition from a superfluid to a Mott insulator in a gas of ultracold atoms",
+      "authors": [
+        "Markus Greiner",
+        "Olaf Mandel",
+        "Tilman Esslinger",
+        "Theodor W. Hänsch",
+        "Immanuel Bloch"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1038/415039a",
+      "location": "Nature 415, 39–44 (2002)",
+      "note": "Landmark experimental realization of the three-dimensional optical-lattice superfluid-to-Mott-insulator transition. Cited for physical context only."
+    },
+    {
+      "title": "Phase diagram and thermodynamics of the three-dimensional Bose-Hubbard model",
+      "authors": [
+        "B. Capogrosso-Sansone",
+        "N. V. Prokof'ev",
+        "B. V. Svistunov"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.75.134302",
+      "location": "Physical Review B 75, 134302 (2007)",
+      "note": "Quantum Monte Carlo benchmark locating the three-dimensional unit-filling Mott tip near U/t ≈ 29.34, providing physical context for the rigorous analytical threshold g = U/t ≥ 1547/50 = 30.94 proved here. No numerical result from this paper is assumed."
+    },
+    {
+      "title": "Drude weight in hard-core boson systems: Possibility of a finite-temperature ideal conductor",
+      "authors": [
+        "Gourab Majumder",
+        "Arti Garg"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.94.134508",
+      "location": "Physical Review B 94, 134508 (2016)",
+      "note": "Background reference for the lattice optical Drude weight and its relation to the static superfluid stiffness. Here both quantities and their exact zero-temperature equality D = Υ/t are proved directly from first principles for soft-core bosons; no result from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25576090) providing the weak-coupling theorem BH.uniform_order reproduced in BH/ (with Solution.lean imported as BH/Weak.lean) and the finite-volume model template adapted to side lengths S = L + 2 ≥ 2 in Mott/. See NOTICE for the exact list of adapted files."
+    },
+    {
+      "id": "https://github.com/takkyu2/mott-cycles-3d-lean",
+      "relationship": "other",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI: https://doi.org/10.5281/zenodo.25577104) studying the positive-temperature strong-coupling unit-filling three-dimensional Bose–Hubbard model."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.quant-gas"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "Lean 4.36.0 with Mathlib v4.36.0, verified via clean Lean 4.36.0 builds (single-threaded per worker) and con-ron v4.37.0-rc2 (--verified), with untrusted C++/Python proposal generation for the four finite-window certificates translated into kernel-checked Lean proofs.",
+        "prompting_notes": "Problem formulation, formalization targets, and verification standards were specified by the author; mathematical proofs, Lean 4 formalization, and documentation were developed iteratively with OpenAI Codex and reviewed against the independent Challenge.lean specification."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All fifteen public theorems in Mott (listed in comparator.json) are proved in the Solution import closure with zero sorry placeholders and using only propext, Classical.choice, and Quot.sound; each of the fifteen independent theorem declarations in Challenge.lean contains one intentional sorry placeholder (excluded from proof sorry counts). Eleven enumeration-free theorems and all 278 ordinary modules build and verify via scripts/verify.sh and scripts/compare.sh; the four sharp-threshold theorems at g ≥ 1547/50 additionally require 1,872 externally generated finite-window Lean modules (~5.48 GB of generated inputs, exceeding Palomar's 500 MiB submission limit) reconstructed and verified via scripts/full.sh and scripts/compare-olean.py. See docs/Verification.md for full details.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Mott.sector_model",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.line_exclusion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.unbounded_plateau",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.exact_gaps",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.spatial_decay",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.phase_separation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.insulating_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.conducting_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.condensate_mode",
+        "file": "Mott/Identities.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.finite_optics",
+        "file": "Mott/Identities.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.grand_gap",
+        "file": "Mott/GrandGap.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.mott_plateau",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.mott_clustering",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.mott_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Mott.unit_filling_transition",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Lean parameter L : ℕ encodes periodic cubic side length S = L + 2 ≥ 2 (or S = L + 3 ≥ 3 in statements passing L + 1 for direct comparison with the weak-coupling library). Each site carries one forward bond label along each of the three axes and its transpose, so at side length S = 2 both parallel bond labels between opposite sites are retained. The unit-filling particle number is exact volume V = S³, and each particle-number sector retains all nonnegative site occupations with no local cutoff. Dimensionless energies, gaps, chemical potentials, frequencies, and the two-sided optical Drude weight D (with Re σ = π dM) use t > 0 as the energy unit; physical Hamiltonian, free energy, and superfluid stiffness retain the factor t (with Υ = t D at zero temperature). The condensate-fraction definition q evaluates to 0 at N = 0 by Lean's 0 / 0 = 0 division convention, while every theorem involving q assumes 0 < N (condensate_mode) or unit filling N = V ≥ 8. The quadratic bound in Mott.line_exclusion holds for all g ≥ 6 (algebraically vacuous on 6 ≤ g ≤ 6(3 + 2√2) where g² - 36g + 36 ≤ 0, and excluding a nonempty open interval around (g - 6)/2 for g > 6(3 + 2√2)). In Challenge.lean, Mott.mott_plateau existentially quantifies the closed chemical-potential interval [a, b], which the proof instantiates with the explicit rational affine functions left (U/t) and right (U/t) in Mott/Rates.lean. Twist derivatives, ground-state projections, and conductivity pole limits are taken at fixed finite volume before passing to the thermodynamic limit. The phase-transition theorems establish nonanalyticity of liminf_{L→∞} q at some point in [2⁻²⁶, 1547/50] (and in [2⁻²⁶, 6(3 + 2√2)] without enumeration) and assert neither uniqueness of the critical coupling, existence of lim_{L→∞} q for all intermediate couplings, nor nonanalyticity of the unit-filling ground-state energy density."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "The formalization and its independent Challenge.lean specification were developed and audited with OpenAI Codex and verified on Linux x86-64 against Lean 4.36.0 and con-ron v4.37.0-rc2 (--verified), with static Palomar v0.4 checks, input manifests, and pinned window-certificate digests recorded in docs/Verification.md and docs/verification/. No independent human peer review or official Palomar Registry verification is claimed."
+  },
+  "alignment": {
+    "targets": [
+      "Mott.sector_model",
+      "Mott.line_exclusion",
+      "Mott.unbounded_plateau",
+      "Mott.exact_gaps",
+      "Mott.spatial_decay",
+      "Mott.phase_separation",
+      "Mott.insulating_response",
+      "Mott.conducting_response",
+      "Mott.condensate_mode",
+      "Mott.finite_optics",
+      "Mott.grand_gap",
+      "Mott.mott_plateau",
+      "Mott.mott_clustering",
+      "Mott.mott_response",
+      "Mott.unit_filling_transition"
+    ]
+  }
+}

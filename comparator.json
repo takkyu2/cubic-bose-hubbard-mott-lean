@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Mott.sector_model",
+    "Mott.line_exclusion",
+    "Mott.unbounded_plateau",
+    "Mott.exact_gaps",
+    "Mott.spatial_decay",
+    "Mott.phase_separation",
+    "Mott.insulating_response",
+    "Mott.conducting_response",
+    "Mott.condensate_mode",
+    "Mott.finite_optics",
+    "Mott.grand_gap",
+    "Mott.mott_plateau",
+    "Mott.mott_clustering",
+    "Mott.mott_response",
+    "Mott.unit_filling_transition"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
